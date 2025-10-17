@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medicare Advantage Plan Comparison</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 flex items-center justify-center min-h-screen p-4 sm:p-6 lg:p-8">
+
+    <div class="w-full max-w-screen-xl mx-auto">
+        <div class="text-center mb-10">
+            <h1 class="text-3xl md:text-4xl font-bold text-gray-800">Medicare Advantage Plan Comparison</h1>
+            <p class="text-gray-500 mt-2">A visual breakdown of key benefits and allowances.</p>
+        </div>
+        
+        <!-- Main container with shadow and rounded corners -->
+        <div class="shadow-lg rounded-xl overflow-hidden bg-white">
+            <!-- Wrapper for horizontal scrolling on smaller screens -->
+            <div class="overflow-x-auto">
+                <table class="w-full text-sm text-left text-gray-600">
+                    <thead class="text-xs text-white uppercase bg-slate-700">
+                        <tr>
+                            <!-- Table Headers -->
+                            <th scope="col" class="px-6 py-4 font-semibold tracking-wider">Plan Name (Plan ID)</th>
+                            <th scope="col" class="px-6 py-4 font-semibold tracking-wider text-center">Monthly Part B Giveback</th>
+                            <th scope="col" class="px-6 py-4 font-semibold tracking-wider text-center">Annual Part B Giveback (A)</th>
+                            <th scope="col" class="px-6 py-4 font-semibold tracking-wider">OTC/Wellness Allowance</th>
+                            <th scope="col" class="px-6 py-4 font-semibold tracking-wider text-center">Annual OTC Benefit (B)</th>
+                            <th scope="col" class="px-6 py-4 font-semibold tracking-wider text-center">Total Annual Benefit (A+B)</th>
+                            <th scope="col" class="px-6 py-4 font-semibold tracking-wider">Dental Allowance</th>
+                            <th scope="col" class="px-6 py-4 font-semibold tracking-wider">Vision Allowance</th>
+                            <th scope="col" class="px-6 py-4 font-semibold tracking-wider">Hearing Aid Allowance</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Plan 1: Humana USAA Honor Giveback (PPO) -->
+                        <tr class="bg-white border-b hover:bg-gray-50 transition-colors duration-200">
+                            <th scope="row" class="px-6 py-4 font-semibold text-gray-900 whitespace-nowrap">
+                                Humana USAA Honor Giveback (PPO) <br> <span class="font-normal text-gray-500">(H5216-278)</span>
+                            </th>
+                            <td class="px-6 py-4 text-center">Up to $135</td>
+                            <td class="px-6 py-4 text-center font-medium text-slate-800">$1,620</td>
+                            <td class="px-6 py-4">$100 Quarterly</td>
+                            <td class="px-6 py-4 text-center">$400</td>
+                            <td class="px-6 py-4 text-center font-bold text-emerald-600 text-base">$2,020</td>
+                            <td class="px-6 py-4">Up to $1,500</td>
+                            <td class="px-6 py-4">$100 or $200 at PLUS Provider</td>
+                            <td class="px-6 py-4">$699/$999 copay per device (limit 2)</td>
+                        </tr>
+                        <!-- Plan 2: AARP Patriot No Rx (HMO-POS) -->
+                        <tr class="bg-slate-50 border-b hover:bg-gray-100 transition-colors duration-200">
+                            <th scope="row" class="px-6 py-4 font-semibold text-gray-900 whitespace-nowrap">
+                                AARP Patriot No Rx (HMO-POS) <br> <span class="font-normal text-gray-500">(H2802-062-000)</span>
+                            </th>
+                            <td class="px-6 py-4 text-center">Up to $125</td>
+                            <td class="px-6 py-4 text-center font-medium text-slate-800">$1,500</td>
+                            <td class="px-6 py-4">$90 Credit Every Quarter</td>
+                            <td class="px-6 py-4 text-center">$360</td>
+                            <td class="px-6 py-4 text-center font-bold text-emerald-600 text-base">$1,860</td>
+                            <td class="px-6 py-4">Up to $5,000 allowance</td>
+                            <td class="px-6 py-4">$250 allowance every 2 years</td>
+                            <td class="px-6 py-4">$199–$1,249 copay per device (limit 2)</td>
+                        </tr>
+                        <!-- Plan 3: HealthSpring Courage (HMO) -->
+                        <tr class="bg-white border-b hover:bg-gray-50 transition-colors duration-200">
+                            <th scope="row" class="px-6 py-4 font-semibold text-gray-900 whitespace-nowrap">
+                                HealthSpring Courage (HMO) <br> <span class="font-normal text-gray-500">(H4513-078)</span>
+                            </th>
+                            <td class="px-6 py-4 text-center">Up to $115</td>
+                            <td class="px-6 py-4 text-center font-medium text-slate-800">$1,380</td>
+                            <td class="px-6 py-4">$50 Quarterly (Flex Card)</td>
+                            <td class="px-6 py-4 text-center">$200</td>
+                            <td class="px-6 py-4 text-center font-bold text-emerald-600 text-base">$1,580</td>
+                            <td class="px-6 py-4">$2,200 yearly allowance</td>
+                            <td class="px-6 py-4">$200 yearly allowance</td>
+                            <td class="px-6 py-4">$399–$1,800 copay per device (limit 2)</td>
+                        </tr>
+                        <!-- Plan 4: Wellcare Patriot Giveback Preferred (HMO-POS) -->
+                        <tr class="bg-slate-50 border-b hover:bg-gray-100 transition-colors duration-200">
+                            <th scope="row" class="px-6 py-4 font-semibold text-gray-900 whitespace-nowrap">
+                                Wellcare Patriot Giveback Preferred <br> <span class="font-normal text-gray-500">(H9630-015)</span>
+                            </th>
+                            <td class="px-6 py-4 text-center">$110</td>
+                            <td class="px-6 py-4 text-center font-medium text-slate-800">$1,320</td>
+                            <td class="px-6 py-4">$15 Monthly (Spendables® card)</td>
+                            <td class="px-6 py-4 text-center">$180</td>
+                            <td class="px-6 py-4 text-center font-bold text-emerald-600 text-base">$1,500</td>
+                            <td class="px-6 py-4">Up to $4,000 allowance</td>
+                            <td class="px-6 py-4">Up to $200 combined allowance yearly</td>
+                            <td class="px-6 py-4">Up to $500 per ear yearly</td>
+                        </tr>
+                        <!-- Plan 5: HumanaChoice Giveback (PPO) -->
+                        <tr class="bg-white border-b hover:bg-gray-50 transition-colors duration-200">
+                            <th scope="row" class="px-6 py-4 font-semibold text-gray-900 whitespace-nowrap">
+                                HumanaChoice Giveback (PPO) <br> <span class="font-normal text-gray-500">(H7617-056)</span>
+                            </th>
+                            <td class="px-6 py-4 text-center">Up to $100</td>
+                            <td class="px-6 py-4 text-center font-medium text-slate-800">$1,200</td>
+                            <td class="px-6 py-4">Not explicitly stated/Not covered</td>
+                            <td class="px-6 py-4 text-center">$0</td>
+                            <td class="px-6 py-4 text-center font-bold text-emerald-600 text-base">$1,200</td>
+                            <td class="px-6 py-4">$2,000 combined maximum</td>
+                            <td class="px-6 py-4">$100 or $200 at PLUS Provider</td>
+                            <td class="px-6 py-4">$699/$999 copay per device (limit 2)</td>
+                        </tr>
+                        <!-- Plan 6: Wellcare Patriot Giveback (HMO-POS) -->
+                        <tr class="bg-slate-50 border-b hover:bg-gray-100 transition-colors duration-200">
+                            <th scope="row" class="px-6 py-4 font-semibold text-gray-900 whitespace-nowrap">
+                                Wellcare Patriot Giveback (HMO-POS) <br> <span class="font-normal text-gray-500">(H1416-058)</span>
+                            </th>
+                            <td class="px-6 py-4 text-center">$70</td>
+                            <td class="px-6 py-4 text-center font-medium text-slate-800">$840</td>
+                            <td class="px-6 py-4">$40 Monthly (Spendables® card)</td>
+                            <td class="px-6 py-4 text-center">$480</td>
+                            <td class="px-6 py-4 text-center font-bold text-emerald-600 text-base">$1,320</td>
+                            <td class="px-6 py-4">Up to $1,000 allowance</td>
+                            <td class="px-6 py-4">Up to $300 combined allowance yearly</td>
+                            <td class="px-6 py-4">Up to $1,000 per ear yearly</td>
+                        </tr>
+                        <!-- Plan 7: Humana USAA Honor Giveback (Regional PPO) -->
+                        <tr class="bg-white hover:bg-gray-50 transition-colors duration-200">
+                            <th scope="row" class="px-6 py-4 font-semibold text-gray-900 whitespace-nowrap">
+                                Humana USAA Honor Giveback (Regional PPO) <br> <span class="font-normal text-gray-500">(R1532-001)</span>
+                            </th>
+                            <td class="px-6 py-4 text-center">Up to $56</td>
+                            <td class="px-6 py-4 text-center font-medium text-slate-800">$672</td>
+                            <td class="px-6 py-4">$50 Quarterly (Mail Order OTC)</td>
+                            <td class="px-6 py-4 text-center">$200</td>
+                            <td class="px-6 py-4 text-center font-bold text-emerald-600 text-base">$872</td>
+                            <td class="px-6 py-4">Up to $4,000 allowance</td>
+                            <td class="px-6 py-4">$50 or $100 at PLUS Provider</td>
+                            <td class="px-6 py-4">$699/$999 copay per device (limit 2)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <p class="text-center text-gray-500 text-xs mt-6">
+            <strong>Disclaimer:</strong> This is a summary and not a complete list of benefits. Benefits, premiums, and/or copayments/coinsurance may change on January 1 of each year.
+        </p>
+    </div>
+
+</body>
+</html>
